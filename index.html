@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <title>ฝากซื้อด้วย</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Link to styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1 id="app-name">ฝากซื้อด้วย</h1>
+    <p class="page-subtitle">เครื่องมือบันทึกรายการที่เพื่อน ๆ ฝากซื้อ (ตัวอย่างหน้าเว็บแบบสแตติก)</p>
+  </header>
+
+  <main class="container">
+    <!-- รายชื่อผู้มีสิทธิฝากซื้อ -->
+    <section class="card" aria-labelledby="allowed-heading">
+      <h2 id="allowed-heading" class="section-title">รายชื่อผู้มีสิทธิฝากซื้อ</h2>
+      <p class="section-subtitle">(ชื่อคนในกลุ่มที่มาร่วมทำวันนี้)</p>
+      <ul id="member-list" class="checklist">
+        <li>อติวงศ์ สุขาโต</li>
+        <li>โปรดปราน บุณยพุกกณะ</li>
+        <li>ณัฐวุฒิ หนูไฟโรจน์</li>
+      </ul>
+    </section>
+
+    <!-- รายการฝากซื้อ -->
+    <section class="card" aria-labelledby="orders-heading">
+      <h2 id="orders-heading" class="section-title">รายการฝากซื้อ</h2>
+
+      <div class="table-wrap">
+        <table id="itemlist-table">
+          <caption class="visually-hidden">ตารางบันทึกรายการฝากซื้อ</caption>
+          <thead>
+            <tr>
+              <th scope="col">ของที่ฝากซื้อ</th>
+              <th scope="col">ชื่อผู้ฝากซื้อ</th>
+              <th scope="col" class="col-price">ราคา (บาท)</th>
+              <th scope="col" class="col-action">ดำเนินการ</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr class="item">
+              <td>โค้กส้ม (ขวด)</td>
+              <td>อติวงศ์ สุขาโต</td>
+              <td class="num">18.00</td>
+              <td><button type="button" class="btn btn-ghost deletebutton">ลบ</button></td>
+            </tr>
+            <tr class="item">
+              <td>ข้าวผัดปู (เวฟด้วย)</td>
+              <td>ณัฐวุฒิ หนูไฟโรจน์</td>
+              <td class="num">45.00</td>
+              <td><button type="button" class="btn btn-ghost deletebutton">ลบ</button></td>
+            </tr>
+            <tr class="item">
+              <td>ปูอัดแพ็คเล็ก</td>
+              <td>โปรดปราน บุณยพุกกณะ</td>
+              <td class="num">40.00</td>
+              <td><button type="button" class="btn btn-ghost deletebutton">ลบ</button></td>
+            </tr>
+            <tr class="item">
+              <td>น้ำทิพย์ (เอาขวดไม่ยวบยาบ)</td>
+              <td>ณัฐวุฒิ หนูไฟโรจน์</td>
+              <td class="num">7.00</td>
+              <td><button type="button" class="btn btn-ghost deletebutton">ลบ</button></td>
+            </tr>
+            <tr class="item">
+              <td>C-Vitt มะนาว</td>
+              <td>ณัฐวุฒิ หนูไฟโรจน์</td>
+              <td class="num">15.50</td>
+              <td><button type="button" class="btn btn-ghost deletebutton">ลบ</button></td>
+            </tr>
+          </tbody>
+
+          <tfoot>
+            <tr>
+              <td>
+                <label for="itemname-input" class="visually-hidden">ของที่ฝากซื้อ</label>
+                <input id="itemname-input" type="text" placeholder="ของที่ฝากซื้อ">
+              </td>
+              <td>
+                <label for="name-to-add" class="visually-hidden">ชื่อผู้ฝากซื้อ</label>
+                <select id="name-to-add">
+                  <option value="">— เลือกผู้ฝากซื้อ —</option>
+                  <option>อติวงศ์ สุขาโต</option>
+                  <option>โปรดปราน บุณยพุกกณะ</option>
+                  <option>ณัฐวุฒิ หนูไฟโรจน์</option>
+                </select>
+              </td>
+              <td>
+                <label for="price-to-add" class="visually-hidden">ราคา (บาท)</label>
+                <input id="price-to-add" type="number" inputmode="decimal" step="0.01" placeholder="ราคา (บาท)">
+              </td>
+              <td>
+                <button id="addbutton" type="button" class="btn btn-primary">เพิ่ม</button>
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="helper-text">คุณสามารถเพิ่มแถวใหม่ด้วยปุ่ม “เพิ่ม” หรือลบด้วยปุ่ม “ลบ” ได้</p>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>งานวิชา Foundation of Web Development (Frontend I)</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
