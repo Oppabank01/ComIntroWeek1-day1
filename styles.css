@@ -240,3 +240,32 @@ body{
     padding: 10px 12px;
   }
 }
+
+/* ========== Totals summary ========== */
+.totals{
+  margin-top: var(--space);
+}
+.totals-overall{
+  margin: 0 0 8px 0;
+  font-size: 1.05rem;
+}
+.totals-list{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.totals-list li{
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-top: 1px dashed #e5e7eb;
+}
+.totals-list li:first-child{
+  border-top: 0;
+}
+.totals-name{
+  color: var(--muted);
+}
+.totals-amount{
+  font-weight: 600;
+}
